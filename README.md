@@ -12,6 +12,8 @@ https://github.com/user-attachments/assets/8913b69d-37ba-46e7-85b7-c331d9bd7622
 
 Посмотреть проект можно [по ссылке на GitHub Pages](https://beschetnova.github.io/ecohabits_test/) 
 
+*Для составления описания экопривычек использовался ИИ*
+
 ___
 ### Функциональность
 
